@@ -2,6 +2,8 @@ Fiziksel olarak göremediğimiz yerleri (derin okyanus tabanları ve gezegen yü
 # Başka Bir Dünyanın Atlası 
 
 🔗 **Projeyi İncele – https://arcg.is/DL8jf2**
+<img width="1896" height="712" alt="Ekran görüntüsü 2026-11-27 231520" src="https://github.com/user-attachments/assets/db049521-dcc1-43b4-9cbb-c87c1f73952c" />
+
 
 
 
